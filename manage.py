@@ -4,7 +4,7 @@ from flask.ext.migrate import Migrate, MigrateCommand
 from app import create_app, db
 from app.models import ArticleType, article_types, Source, \
     Comment, Article, User, Menu, ArticleTypeSetting, BlogInfo, \
-    Plugin, BlogView
+    Plugin
 
 app = create_app()
 manager = Manager(app)
